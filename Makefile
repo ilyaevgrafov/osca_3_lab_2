@@ -21,3 +21,14 @@ dvi:
 
 clean:
 	rm -f ${filename}.{ps,pdf,log,aux,out,dvi,bbl,blg}
+
+inc-all:
+	$(MAKE) -C inc all
+
+inc-run:
+	$(MAKE) -C inc run
+
+inc-clean:
+	$(MAKE) -C inc clean
+
+.PHONY: inc-all inc-run inc-clean
